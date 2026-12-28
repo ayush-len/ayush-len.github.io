@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayush Kumar — CS Student & Builder</title>
+    <meta
+      name="description"
+      content="Ayush Kumar — 2nd-year B.E. CSE student at BMSCE, Bengaluru. Learning fundamentals, building software and occasional smoking hardware."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="spotlight" aria-hidden="true"></div>
+
+    <div class="layout">
+      <!-- ==================== LEFT RAIL ==================== -->
+      <aside class="rail">
+        <div>
+          <h1 class="name">Ayush Kumar</h1>
+          <p class="role">B.E. CSE · 2nd Year, BMSCE</p>
+          <p class="intro">
+            Learning systems and backend fundamentals from scratch. Mostly
+            software, occasionally debugging breadboards at 3 AM.
+          </p>
+
+          <nav class="nav" aria-label="Primary sections">
+            <a href="#about" class="active">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#hardware">Hardware</a>
+            <a href="#lab">Lab</a>
+            <a href="guestbook.html" class="nav-external">Guestbook ↗</a>
+          </nav>
+
+          <nav class="mobile-nav" aria-label="Quick jump">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#hardware">Hardware</a>
+            <a href="#lab">Lab</a>
+            <a href="guestbook.html">Guestbook ↗</a>
+          </nav>
+        </div>
+
+        <div class="socials" aria-label="Social links">
+          <a
+            href="https://github.com/ayush-len"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/ayush-kumar-0064b2376"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            LinkedIn
+          </a>
+
+          <a href="mailto:a.yush01316@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-10 6L2 7" />
+            </svg>
+            Email
+          </a>
+
+          <!-- Uncomment once you re-export Ayush_Kumar_Resume.pdf without clipped margins
+          <a href="./Ayush_Kumar_Resume.pdf" target="_blank" rel="noreferrer">
+            Resume ↗
+          </a>
+          -->
+        </div>
+      </aside>
+
+      <!-- ==================== MAIN CONTENT ==================== -->
+      <main class="content">
+        <!-- 01 / ABOUT -->
+        <section id="about">
+          <div class="section-label">
+            <span>01 / About</span>
+            <span>Bengaluru, IN</span>
+          </div>
+
+          <div class="about-copy">
+            <p>
+              I'm a second-year Computer Science student at
+              <strong>BMS College of Engineering</strong> (2025–2029). Right
+              now I'm moving from first-year C basics into
+              <strong>Java OOP, Data Structures, and DBMS</strong>—trying to
+              understand how things actually break and work instead of leaning
+              on copy-pasted boilerplate.
+            </p>
+            <p>
+              Outside lectures, I'm part of the tech team at
+              <strong>Singularity</strong> (our space club), volunteer with
+              <strong>CodeLocked</strong>, and occasionally tag along for
+              college treks. Every project below lists the honest slice I
+              personally worked on.
+            </p>
+          </div>
+
+          <div class="stack-line" aria-label="Working tools and languages">
+            <span class="tag">C</span>
+            <span class="tag">Java (Core / OOP)</span>
+            <span class="tag">Git & GitHub</span>
+            <span class="tag">Linux (WSL)</span>
+            <span class="tag">Multimeter</span>
+            <span class="tag tag-muted">Python (basics)</span>
+            <span class="tag tag-muted">SQL / PostgreSQL (learning)</span>
+            <span class="tag tag-muted">HTML / CSS / JS (learning)</span>
+          </div>
+        </section>
+
+        <!-- 02 / PROJECTS -->
+        <section id="projects">
+          <div class="section-label">
+            <span>02 / Projects</span>
+            <span>Honest Slices</span>
+          </div>
+
+          <div class="project-list">
+            <!-- Wrap an <article> in <a href="REPO_URL"> once its repo is public & pinned -->
+            <article class="project-card">
+              <div class="project-meta">Dec 2026</div>
+              <div>
+                <h3 class="project-title">
+                  The Common Table
+                  <span class="project-scope">Team · FSD / DBMS</span>
+                </h3>
+                <p class="project-desc">
+                  Food-rescue web platform connecting donor, NGO, and volunteer
+                  workflows on a PostgreSQL (Supabase) backend.
+                </p>
+                <p class="project-slice">
+                  My slice: debugged the AI photo auto-fill flow in
+                  <code>server.ts</code> (image decoding and HTTP 429/503
+                  rate-limit fallbacks), fixed local setup conflicts, and worked
+                  on the ER/schema diagrams and review docs.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Supabase</span>
+                  <span class="tag">TypeScript</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-meta">Dec 2026</div>
+              <div>
+                <h3 class="project-title">
+                  College Event Management System
+                  <span class="project-scope">Coursework</span>
+                </h3>
+                <p class="project-desc">
+                  Java console application structured around OOP hierarchies,
+                  custom exceptions, Collections, and JDBC persistence.
+                </p>
+                <p class="project-slice">
+                  My slice: resolved a JDK compiler/runtime mismatch
+                  (<code>javac 26</code> vs. <code>java 8</code>) in the startup
+                  script and produced class and architecture diagrams.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Java</span>
+                  <span class="tag">OOP</span>
+                  <span class="tag">JDBC</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-meta">Nov 2026</div>
+              <div>
+                <h3 class="project-title">
+                  <a
+                    href="https://github.com/aswin-0712/Magnificent-Coders"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="project-title"
+                  >
+                    ForenSIQ
+                    <span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                  <span class="project-scope">Team · 24h Hackathon</span>
+                </h3>
+                <p class="project-desc">
+                  Early digital-evidence web prototype built with a Vite
+                  frontend and FastAPI backend.
+                </p>
+                <p class="project-slice">
+                  My slice: codebase rebranding and Git updates, troubleshooting
+                  Vite imports and FastAPI upload validation, plus pitch
+                  framing.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Vite</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">Git</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-meta">Feb 2026</div>
+              <div>
+                <h3 class="project-title">
+                  AR Furniture Spawner
+                  <span class="project-scope">1st-Year Project</span>
+                </h3>
+                <p class="project-desc">
+                  Mobile augmented-reality furniture placement app built in
+                  Unity using C#, Google ARCore, and AR Foundation.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Unity</span>
+                  <span class="tag">C#</span>
+                  <span class="tag">ARCore</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 03 / HARDWARE & COMPETITIONS -->
+        <section id="hardware">
+          <div class="section-label">
+            <span>03 / Hardware & Events</span>
+            <span>Field Notes</span>
+          </div>
+
+          <div class="entry-head">
+            <h3>NSSC 2026 — IIT Kharagpur (Singularity Tech Team)</h3>
+            <time>Oct 2026</time>
+          </div>
+          <p class="entry-sub">
+            Built and raced an autonomous LSRB line-maze-solving robot (Arduino
+            Nano, TB6612FNG driver, XL4015 buck converter, 11.1V 3S LiPo,
+            7-channel IR array). After smoked wires, burnt boards, and a
+            back-current laptop shutdown, I got serious about isolated power
+            rails and multimeter checks before flipping switches.
+          </p>
+
+          <div class="photo-grid">
+            <figure
+              class="photo-slot"
+              data-fallback="assets/iitkgp-team.jpg"
+            >
+              <img
+                src="assets/iitkgp-team.jpg"
+                alt="Singularity team in front of the IIT Kharagpur main building"
+                loading="lazy"
+              />
+              <figcaption>01 / Team · IIT Kharagpur</figcaption>
+            </figure>
+
+            <figure
+              class="photo-slot"
+              data-fallback="assets/maze-robot.jpg"
+            >
+              <img
+                src="assets/maze-robot.jpg"
+                alt="Autonomous maze-solving robot prototype on black tape line"
+                loading="lazy"
+              />
+              <figcaption>02 / LSRB bot on test track</figcaption>
+            </figure>
+
+            <figure
+              class="photo-slot"
+              data-fallback="assets/bench-debug.jpg"
+            >
+              <img
+                src="assets/bench-debug.jpg"
+                alt="Floor debugging session with breadboard, jumper wires, and yellow multimeter"
+                loading="lazy"
+              />
+              <figcaption>03 / 3 AM multimeter check</figcaption>
+            </figure>
+          </div>
+
+          <div class="compact-list">
+            <div class="compact-row">
+              <strong>Smart India Hackathon 2026 · Team BIDWISE AI (SIH26100)</strong>
+              <span>Qualified through the BMSCE internal round; handled the pitch deck and solution framing.</span>
+            </div>
+            <div class="compact-row">
+              <strong>Singularity (BMSCE Space Club)</strong>
+              <span>Tech team member; hosted and moderated the <em>Starstruck</em> online space trivia event and scoped beginner observational astronomy projects.</span>
+            </div>
+            <div class="compact-row">
+              <strong>CodeLocked · Pentagram · Mountaineering Club</strong>
+              <span>Volunteer with the CS club; active member in maths and trekking clubs.</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04 / LAB -->
+        <section id="lab">
+          <div class="section-label">
+            <span>04 / Lab</span>
+            <span>Small Experiments</span>
+          </div>
+
+          <div class="lab-grid">
+            <article class="lab-card">
+              <div class="lab-stage">
+                <canvas
+                  id="constellation"
+                  aria-label="Interactive star constellation canvas. Move pointer to connect stars and click to pulse."
+                ></canvas>
+              </div>
+              <div class="lab-meta">
+                <h3>Constellation Mesh</h3>
+                <p>Move cursor to link nearby nodes; click to pulse a ring.</p>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <div class="lab-stage rail-stage" id="rail-stage">
+                <div class="rail-readout" id="rail-readout">
+                  5.0V LOGIC · 11.1V MOTOR<br />STATUS: ISOLATED
+                </div>
+                <button
+                  type="button"
+                  class="rail-switch"
+                  id="rail-toggle"
+                  role="switch"
+                  aria-checked="false"
+                >
+                  <span class="rail-dot" aria-hidden="true"></span>
+                  <span id="rail-label">Rail: Isolated</span>
+                </button>
+              </div>
+              <div class="lab-meta">
+                <h3>Power-Rail Lesson</h3>
+                <p>Toggle to simulate the NSSC shared-rail back-current fault.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- GUESTBOOK CALLOUT -->
+        <section>
+          <a href="guestbook.html" class="guestbook-cta">
+            <div>
+              <strong>Sign the Guestbook</strong>
+              <span>Drop a note, roast the robot wiring, or leave a project idea.</span>
+            </div>
+            <span class="btn-mono">Open guestbook ↗</span>
+          </a>
+        </section>
+
+        <footer class="site-footer">
+          <span>© 2026 Ayush Kumar</span>
+          <span>Plain HTML · CSS · JS · Zero bloat</span>
+        </footer>
+      </main>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

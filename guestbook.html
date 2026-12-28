@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guestbook — Ayush Kumar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="gb-wrap">
+      <a href="index.html" class="gb-back">← Back to portfolio</a>
+
+      <header class="gb-header">
+        <h1>Guestbook</h1>
+        <p>Leave a short note, say hi, or drop something worth building.</p>
+        <span class="gb-mode" id="gb-mode">
+          Local mode (browser storage) · Supabase next
+        </span>
+      </header>
+
+      <form class="gb-form" id="gb-form" novalidate>
+        <div class="gb-field">
+          <label for="gb-name">Name</label>
+          <input
+            id="gb-name"
+            name="name"
+            type="text"
+            maxlength="40"
+            placeholder="Your name or handle"
+            autocomplete="nickname"
+            required
+          />
+        </div>
+
+        <div class="gb-field">
+          <label for="gb-message">Message</label>
+          <textarea
+            id="gb-message"
+            name="message"
+            maxlength="240"
+            placeholder="Say something brief..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="gb-error" id="gb-error" role="alert"></div>
+
+        <div class="gb-actions">
+          <span class="gb-count" id="gb-count">0 / 240</span>
+          <button type="submit" class="btn-mono">Sign guestbook</button>
+        </div>
+      </form>
+
+      <div class="gb-list-head">
+        <span id="gb-total">0 entries</span>
+        <button type="button" class="btn-ghost" id="gb-reset">
+          Reset local notes
+        </button>
+      </div>
+
+      <ul class="gb-list" id="gb-list" aria-live="polite"></ul>
+    </main>
+
+    <script src="guestbook.js" defer></script>
+  </body>
+</html>
